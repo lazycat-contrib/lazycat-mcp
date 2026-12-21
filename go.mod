@@ -7,7 +7,7 @@ require (
 	gitee.com/linakesi/lzc-sdk v0.1.1-0.20260616013851-7bbb8766e5a2
 	github.com/lib-x/entsqlite v0.2.7
 	github.com/likexian/whois v1.15.7
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.10.0
 	github.com/rs/zerolog v1.35.1
 	google.golang.org/grpc v1.83.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
@@ -42,6 +42,7 @@ require (
 	golang.org/x/net v0.55.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
 	golang.org/x/text v0.37.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260526163538-3dc84a4a5aaa // indirect
 	google.golang.org/protobuf v1.36.11 // indirect
 	modernc.org/libc v1.79.0 // indirect
